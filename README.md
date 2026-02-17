@@ -1,6 +1,8 @@
 # Car Washing Sales Management System (CWSMS)
 
-This workspace contains a full-stack implementation for SmartPark.
+A system that enables  car wash businesses to digitally record car, manage service packages, track payments and generate reports.
+
+
 
 ## Project Structure
 
